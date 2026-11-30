@@ -96,6 +96,10 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .btn-line{border:1.5px solid rgba(244,246,239,.28);color:var(--fg)}
 .btn-line:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-2px)}
 .btn-sm{height:40px;padding:0 1.1rem;font-size:.7rem}
+.btn-dark{background:var(--bg);color:var(--lime);box-shadow:0 4px 0 rgba(11,13,10,.45),0 16px 30px -12px rgba(11,13,10,.5)}
+.btn-dark:hover{transform:translateY(-2px)}
+.join .ks-cta{margin:0 0 28px}
+.join .or{display:block;margin:0 0 14px;font-weight:600;color:rgba(11,13,10,.7)}
 .play-ic{width:22px;height:22px;border-radius:50%;background:var(--lime);color:var(--bg);display:grid;place-items:center}
 .play-ic svg{width:9px;height:9px;transform:none!important}
 
@@ -528,7 +532,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .join .label{color:rgba(11,13,10,.7)}
 .join h2{font-size:clamp(2.6rem,7vw,5.8rem);margin:12px 0 16px;color:var(--bg)}
 .join h2 .accent{color:#fff;font-style:italic;font-stretch:92%;text-shadow:0 .06em 0 rgba(11,13,10,.85)}
-.join .lede{margin:0 auto 32px;text-align:center;color:rgba(11,13,10,.78);font-weight:500}
+.join .lede{margin:0 auto 32px;text-align:center;color:rgba(11,13,10,.78);font-weight:500;text-wrap:balance}
 .join-card{position:absolute;width:clamp(86px,10vw,150px);z-index:-1}
 .join-card .card{width:100%;aspect-ratio:var(--card-ar);border-radius:var(--card-r);overflow:hidden;box-shadow:0 30px 50px -24px rgba(0,0,0,.55)}
 .join-card .card img,.panel-art .card img{display:block;width:100%;height:100%;object-fit:cover}
@@ -544,6 +548,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .mc #mce-EMAIL::placeholder{color:var(--faint)}
 .mc .clear.foot{flex:none;margin:0!important;padding:0!important}
 .mc #mce-responses{flex-basis:100%;order:3}
+@media (max-width:520px){.mc .mc-field-group{flex:0 0 auto}.mc #mc_embed_signup_scroll{border-radius:28px}}
 .mc #mc-embedded-subscribe{height:52px;padding:0 26px!important;margin:0!important;border:0!important;border-radius:999px!important;background:var(--lime)!important;color:var(--bg)!important;font:800 .8rem var(--display)!important;letter-spacing:.1em!important;text-transform:uppercase;cursor:pointer;width:auto!important;transition:background .25s,transform .25s!important}
 .mc #mc-embedded-subscribe:hover{background:#d8ff5c!important;transform:scale(1.03)}
 .mc .response{margin:6px 14px 8px!important;padding:0!important;font-weight:500;font-size:.9rem;text-align:left}
@@ -614,7 +619,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <a href="#cards" data-nav="cards">The Deck</a>
       <a href="#rules" data-nav="rules">How to Play</a>
     </div>
-    <a href="#footer-waitlist" class="btn btn-primary">Join the Team</a>
+    <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary">Follow on Kickstarter</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" id="burger"><i></i></button>
   </div>
 </nav>
@@ -625,7 +630,8 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
   <a href="#cards"><small>03</small>The Deck</a>
   <a href="#rules"><small>04</small>How to Play</a>
   <button type="button" data-guide><small>05</small>Rule Book</button>
-  <a href="#footer-waitlist" class="btn btn-primary btn-sm">Join the Team</a>
+  <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Follow on Kickstarter</a>
+  <a href="#footer-waitlist" class="btn btn-line btn-sm" style="color:var(--fg)">Join the Team</a>
 </div>
 <div id="balls" aria-hidden="true"></div>
 
@@ -641,7 +647,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <h1 class="display" data-hero-title><span class="line">Tennis</span><span class="line">with a</span><span class="line"><span class="twist">twist!</span></span></h1>
       <p class="hero-sub" data-hero>The fast, strategic card game where every card is a shot and every rally can turn on a single play.</p>
       <div class="hero-ctas" data-hero>
-        <a href="#footer-waitlist" class="btn btn-primary">Join the Team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary">Follow on Kickstarter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <button type="button" class="btn btn-line" data-video><span class="play-ic"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg></span>Watch Trailer</button>
       </div>
       <div class="hero-meta" data-hero><span>Singles &amp; doubles</span><span>Custom dice</span><span>Fast rallies</span></div>
@@ -897,7 +903,9 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
           <p>Updates, behind-the-scenes and playtest invites. Come rally with the crew.</p>
         </div>
         <div class="row">
+          <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-line btn-sm">Kickstarter</a>
           <a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener" class="btn btn-line btn-sm">Instagram</a>
+          <a href="https://www.tiktok.com/@slice_thetenniscardgame" target="_blank" rel="noopener" class="btn btn-line btn-sm">TikTok</a>
           <a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener" class="btn btn-line btn-sm">Discord</a>
         </div>
       </article>
@@ -915,7 +923,9 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
   <div class="wrap">
     <span class="label" data-reveal>Launch list</span>
     <h2 class="display" data-split>Join the <span class="accent">team!</span></h2>
-    <p class="lede" data-reveal>SLICE! is coming to Kickstarter. Sign up and we&rsquo;ll email you the moment it launches, so you can grab the early-bird price before it&rsquo;s gone.</p>
+    <p class="lede" data-reveal>SLICE! is coming to Kickstarter, with a goal of launching in March 2027. Follow the project to be notified the moment it goes live.</p>
+    <div class="ks-cta" data-reveal><a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-dark">Follow on Kickstarter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <span class="or" data-reveal>Or get launch updates by email:</span>
     <div class="mc" data-reveal>
       <div id="mc_embed_signup">
         <form action="https://gmail.us12.list-manage.com/subscribe/post?u=09da8aa663e81dbe6e6b6d27d&amp;id=174a3a8095&amp;f_id=003068e9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank">
@@ -945,7 +955,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <img src="assets/slice-logo-sm.png" alt="SLICE!">
       <div class="foot-cols">
         <div><span class="label">Explore</span><a href="#rally">The Rally</a><a href="#cards">The Deck</a><a href="#rules">How to Play</a><button type="button" data-guide>Rule Book</button></div>
-        <div><span class="label">Follow</span><a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener">Instagram</a><a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener">Discord</a><button type="button" data-video>Trailer</button></div>
+        <div><span class="label">Follow</span><a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener">Kickstarter</a><a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@slice_thetenniscardgame" target="_blank" rel="noopener">TikTok</a><a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener">Discord</a><button type="button" data-video>Trailer</button></div>
       </div>
     </div>
     <p class="mega" aria-hidden="true">SLICE!</p>
