@@ -134,7 +134,10 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .mmenu a:hover,.mmenu button:hover{background:rgba(244,246,239,.06)}
 .mmenu small{font-size:.66rem;color:var(--lime);width:18px}
 .mmenu .btn{margin-top:6px;justify-content:center;color:var(--bg)}
-@media (max-width:900px){.links,.nav .btn-primary{display:none}.burger{display:grid}.nav-inner{height:56px}}
+.nav .btn-line{box-shadow:none;color:var(--fg)}
+.nav .btn-line:hover{color:var(--lime)}
+@media (min-width:901px) and (max-width:1240px){.nav .nav-ks{display:none}}
+@media (max-width:900px){.links,.nav .btn{display:none}.burger{display:grid}.nav-inner{height:56px}}
 
 /* ============================================================
    Hero: "The Serve"
@@ -619,7 +622,8 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <a href="#cards" data-nav="cards">The Deck</a>
       <a href="#rules" data-nav="rules">How to Play</a>
     </div>
-    <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary">Follow on Kickstarter</a>
+    <a href="#footer-waitlist" class="btn btn-primary">Join the Mailing List</a>
+    <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-line nav-ks">Follow on Kickstarter</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" id="burger"><i></i></button>
   </div>
 </nav>
@@ -630,8 +634,8 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
   <a href="#cards"><small>03</small>The Deck</a>
   <a href="#rules"><small>04</small>How to Play</a>
   <button type="button" data-guide><small>05</small>Rule Book</button>
-  <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Follow on Kickstarter</a>
-  <a href="#footer-waitlist" class="btn btn-line btn-sm" style="color:var(--fg)">Join the Team</a>
+  <a href="#footer-waitlist" class="btn btn-primary btn-sm">Join the Mailing List</a>
+  <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-line btn-sm" style="color:var(--fg)">Follow on Kickstarter</a>
 </div>
 <div id="balls" aria-hidden="true"></div>
 
@@ -647,7 +651,8 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <h1 class="display" data-hero-title><span class="line">Tennis</span><span class="line">with a</span><span class="line"><span class="twist">twist!</span></span></h1>
       <p class="hero-sub" data-hero>The fast, strategic card game where every card is a shot and every rally can turn on a single play.</p>
       <div class="hero-ctas" data-hero>
-        <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-primary">Follow on Kickstarter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#footer-waitlist" class="btn btn-primary">Join the Mailing List</a>
+        <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-line">Follow on Kickstarter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <button type="button" class="btn btn-line" data-video><span class="play-ic"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg></span>Watch Trailer</button>
       </div>
       <div class="hero-meta" data-hero><span>Singles &amp; doubles</span><span>Custom dice</span><span>Fast rallies</span></div>
