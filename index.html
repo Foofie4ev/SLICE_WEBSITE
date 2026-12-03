@@ -161,6 +161,8 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .hero-copy .hero-ctas,.hero-copy .hero-meta{justify-content:center}
 .hero-kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
 .hero-kicker i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(198,244,50,.2);animation:blink 1.6s ease-in-out infinite}
+.hero-kicker{flex-wrap:wrap;justify-content:center;row-gap:6px}
+.hero-kicker .soon{flex-basis:100%;text-align:center;white-space:nowrap}
 @keyframes blink{50%{box-shadow:0 0 0 8px rgba(198,244,50,0)}}
 .hero h1{font-size:clamp(2.4rem,min(5.6vw,10.5svh),5.4rem);line-height:.92;margin:0}
 .hero h1 .line{display:block}
@@ -648,7 +650,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
   
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="label hero-kicker" data-hero><i></i>The tennis card game &middot; Coming soon</div>
+      <div class="label hero-kicker" data-hero><i></i>The tennis card game<span class="soon">Coming soon</span></div>
       <h1 class="display" data-hero-title><span class="line">Tennis</span><span class="line">with a</span><span class="line"><span class="twist">twist!</span></span></h1>
       <p class="hero-sub" data-hero>The fast, strategic card game where every card is a shot and every rally can turn on a single play.</p>
       <div class="hero-ctas" data-hero>
