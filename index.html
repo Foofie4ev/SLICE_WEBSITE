@@ -586,7 +586,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 .video-box iframe{width:100%;height:100%;border:0;display:block}
 .guide-modal{grid-template-rows:auto 1fr auto;padding-top:calc(env(safe-area-inset-top,0px) + 26px)}
 .guide-count{justify-self:center}
-.guide-view{position:relative;width:100%;height:100%;min-height:0;display:grid;place-items:center;padding:14px 0}
+.guide-view{grid-template:minmax(0,1fr)/minmax(0,1fr);position:relative;width:100%;height:100%;min-height:0;display:grid;place-items:center;padding:14px 0}
 .guide-view img{max-height:100%;max-width:min(520px,100%);width:auto;height:auto;object-fit:contain;border-radius:12px}
 .g-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(11,13,10,.6)}
 .g-prev{left:0}.g-next{right:0}
@@ -896,7 +896,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
         </div>
         <div class="row">
           <a href="#" class="btn btn-line btn-sm" data-toast="Steam Workshop link coming soon">Get the mod</a>
-          <a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener" class="btn btn-line btn-sm">Find players</a>
+          <a href="https://discord.gg/NJeznTPuu4" target="_blank" rel="noopener" class="btn btn-line btn-sm">Find players</a>
         </div>
       </article>
       <article class="panel" data-reveal>
@@ -909,7 +909,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
           <a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener" class="btn btn-line btn-sm">Kickstarter</a>
           <a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener" class="btn btn-line btn-sm">Instagram</a>
           <a href="https://www.tiktok.com/@slice_thetenniscardgame" target="_blank" rel="noopener" class="btn btn-line btn-sm">TikTok</a>
-          <a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener" class="btn btn-line btn-sm">Discord</a>
+          <a href="https://discord.gg/NJeznTPuu4" target="_blank" rel="noopener" class="btn btn-line btn-sm">Discord</a>
         </div>
       </article>
     </div>
@@ -949,7 +949,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
       <img src="assets/slice-logo-sm.png" alt="SLICE!">
       <div class="foot-cols">
         <div><span class="label">Explore</span><a href="#rally">The Rally</a><a href="#cards">The Deck</a><a href="#rules">How to Play</a><button type="button" data-guide>Rule Book</button></div>
-        <div><span class="label">Follow</span><a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener">Kickstarter</a><a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@slice_thetenniscardgame" target="_blank" rel="noopener">TikTok</a><a href="https://discord.gg/rs7NV8xy" target="_blank" rel="noopener">Discord</a><button type="button" data-video>Trailer</button></div>
+        <div><span class="label">Follow</span><a href="https://www.kickstarter.com/projects/slicethecardgame/slice-the-tennis-card-game" target="_blank" rel="noopener">Kickstarter</a><a href="https://www.instagram.com/slice_thetenniscardgame" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@slice_thetenniscardgame" target="_blank" rel="noopener">TikTok</a><a href="https://discord.gg/NJeznTPuu4" target="_blank" rel="noopener">Discord</a><button type="button" data-video>Trailer</button></div>
       </div>
     </div>
     <p class="mega" aria-hidden="true">SLICE!</p>
@@ -965,7 +965,7 @@ h2.title{font-size:clamp(2rem,4.6vw,3.9rem);margin:.5rem 0 0}
 
 <div class="modal guide-modal" id="pocket-guide-modal" role="dialog" aria-modal="true" aria-label="Rule Book">
   <button class="modal-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <div class="label guide-count" id="page-counter">1 / 24</div>
+  <div class="label guide-count" id="page-counter">1 / 20</div>
   <div class="guide-view">
     <button class="circle-btn g-arrow g-prev" type="button" id="g-prev" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
     <img id="guide-image" src="assets/rulebook/page_01.jpg" alt="Rule Book page">
@@ -1152,7 +1152,7 @@ $$('[data-video]').forEach(b => {
 });
 
 /* rule book viewer */
-const guidePages = Array.from({ length: 24 }, (_, i) => `assets/rulebook/page_${String(i + 1).padStart(2, '0')}.jpg`);
+const guidePages = Array.from({ length: 20 }, (_, i) => `assets/rulebook/page_${String(i + 1).padStart(2, '0')}.jpg`);
 let page = 0;
 try { page = Math.min(guidePages.length - 1, parseInt(localStorage.getItem('rulebookPage')) || 0); } catch (e) {}
 const gImg = $('#guide-image'), thumbs = $('#thumbs'), gm = $('#pocket-guide-modal');
